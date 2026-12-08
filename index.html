@@ -38,6 +38,7 @@ h3 { font: 500 0.8rem var(--mono); text-transform: uppercase; letter-spacing: 0.
 .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; margin-top: auto; font-size: 0.88rem; }
 .item .meta { margin-top: auto; border-top: 1px solid var(--soft); padding-top: 8px; padding-bottom: 14px; }
 .item .desc { margin-bottom: 12px; }
+.price { font-weight: 600; }
 .check { font: 500 0.75rem var(--mono); text-transform: uppercase; letter-spacing: 0.05em; border: 1px dashed var(--fg); padding: 1px 6px; }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--fg); color: var(--muted); font-size: 0.9rem; }
 footer p { margin: 0 0 8px; max-width: 62ch; }
@@ -74,16 +75,16 @@ footer p { margin: 0 0 8px; max-width: 62ch; }
       <div class="time">11:00 til 19:00</div>
       <h4>KANAL, Centre Pompidou</h4>
       <p class="where">Quai des Péniches, ved kanalen</p>
-      <p class="desc">Det nye kunstmuseet i den gamle Citroën-garasjen, åpnet 28. november. Utstillingene inkluderer «NO SHOW» og «Right to the City, Right to the Future». Gratis for barn under 12.</p>
-      <div class="meta"><a href="https://kanal.brussels/en/visit">kanal.brussels</a><span class="check">Sjekk pris for voksne</span></div>
+      <p class="desc">Det nye kunstmuseet i den gamle Citroën-garasjen, åpnet 28. november. Utstillingene inkluderer «NO SHOW» og «Right to the City, Right to the Future».</p>
+      <div class="meta"><span class="price">Gratis under 12 år</span><a href="https://kanal.brussels/en/visit">kanal.brussels</a><span class="check">Sjekk pris for voksne</span></div>
     </li>
     <li class="item">
       <img src="img/shamia.jpg" alt="Hussein Shamia, Faces of Where I Am From" loading="lazy">
       <div class="time">13:00 til 18:00</div>
       <h4>Hussein Shamia: Faces of Where I Am From</h4>
       <p class="where">Beursschouwburg, Rue Auguste Orts 20, sentrum</p>
-      <p class="desc">Utstilling. Gratis.</p>
-      <div class="meta"><a href="https://www.beursschouwburg.be/">beursschouwburg.be</a></div>
+      <p class="desc">Utstilling.</p>
+      <div class="meta"><span class="price">Gratis</span><a href="https://www.beursschouwburg.be/">beursschouwburg.be</a></div>
     </li>
   </ul>
 
@@ -109,24 +110,16 @@ footer p { margin: 0 0 8px; max-width: 62ch; }
       <div class="time">09:00 til 17:00</div>
       <h4>Antikvitetsmarkedet på Sablon</h4>
       <p class="where">Place du Grand Sablon</p>
-      <p class="desc">Antikviteter, minst 30 år gamle. Gratis å gå rundt. Sjokoladebutikkene ligger rundt plassen.</p>
-      <div class="meta"><a href="https://www.brussels.be/outdoor-markets">brussels.be</a></div>
+      <p class="desc">Antikviteter, minst 30 år gamle. Sjokoladebutikkene ligger rundt plassen.</p>
+      <div class="meta"><span class="price">Gratis</span><a href="https://www.brussels.be/outdoor-markets">brussels.be</a></div>
     </li>
     <li class="item">
       <img src="img/skoyte.jpg" alt="Skøytebanen i Gare Maritime" loading="lazy">
       <div class="time">10:00 til 20:00</div>
       <h4>Skøytebane inne i Gare Maritime</h4>
       <p class="where">Tour &amp; Taxis, Rue Picard 11. Kort gåtur fra KANAL.</p>
-      <p class="desc">Innendørs skøytebane i den gamle godsstasjonen. 8 euro for voksne, skøyter er med.</p>
-      <div class="meta"><a href="https://tour-taxis.com/events/3615/">tour-taxis.com</a></div>
-    </li>
-    <li class="item">
-      <img src="img/makers.jpg" alt="Christmas Makers Market" loading="lazy">
-      <div class="time">12:00 til 20:00</div>
-      <h4>Christmas Makers Market</h4>
-      <p class="where">Gare Maritime, Tour &amp; Taxis</p>
-      <p class="desc">Marked med lokale designere og håndverkere. Gratis inngang. Mye mindre enn det store julemarkedet.</p>
-      <div class="meta"><a href="https://tour-taxis.com/events/christmas-makers-market/">tour-taxis.com</a><span class="check">Sjekk klokkeslett</span></div>
+      <p class="desc">Innendørs skøytebane i den gamle godsstasjonen.</p>
+      <div class="meta"><span class="price">8 euro for voksne, med skøyter</span><a href="https://tour-taxis.com/events/3615/">tour-taxis.com</a></div>
     </li>
     <li class="item">
       <img src="img/kanal.jpg" alt="KANAL-bygningen ved kanalen" loading="lazy">
@@ -137,28 +130,36 @@ footer p { margin: 0 0 8px; max-width: 62ch; }
       <div class="meta"><a href="https://kanal.brussels/en/visit">kanal.brussels</a></div>
     </li>
     <li class="item">
+      <img src="img/makers.jpg" alt="Christmas Makers Market" loading="lazy">
+      <div class="time">12:00 til 20:00</div>
+      <h4>Christmas Makers Market</h4>
+      <p class="where">Gare Maritime, Tour &amp; Taxis</p>
+      <p class="desc">Marked med lokale designere og håndverkere. Mye mindre enn det store julemarkedet.</p>
+      <div class="meta"><span class="price">Gratis</span><a href="https://tour-taxis.com/events/christmas-makers-market/">tour-taxis.com</a><span class="check">Sjekk klokkeslett</span></div>
+    </li>
+    <li class="item">
       <img src="img/shamia.jpg" alt="Hussein Shamia, Faces of Where I Am From" loading="lazy">
       <div class="time">13:00 til 18:00</div>
       <h4>Hussein Shamia: Faces of Where I Am From</h4>
       <p class="where">Beursschouwburg, sentrum</p>
-      <p class="desc">Utstilling. Gratis.</p>
-      <div class="meta"><a href="https://www.beursschouwburg.be/">beursschouwburg.be</a></div>
+      <p class="desc">Utstilling.</p>
+      <div class="meta"><span class="price">Gratis</span><a href="https://www.beursschouwburg.be/">beursschouwburg.be</a></div>
     </li>
     <li class="item">
       <img src="img/odyssea.png" alt="Plakat for Cabaret Odyssea" loading="lazy">
       <div class="time">16:00, dørene åpner 15:15</div>
       <h4>Cabaret Odyssea</h4>
       <p class="where">Magic Cabaret, Gare Maritime, Tour &amp; Taxis, ved kanalen</p>
-      <p class="desc">Kabaret med elleve artister på scenen, om tre barn som mister foreldrene og legger ut på en odyssé. Varer ca. 2 timer og 15 minutter med pause. Mat kan bestilles på forhånd: delingsfat for to med drikke (46 til 85 euro) til forshowet eller pausen, eller middag etter showet på brasseriet Correspondance i Gare Maritime (39 euro for to retter, 53 for tre, uten drikke, bordet fra 18:30). Fra 30 euro, pluss gebyr. Kom gjerne 45 minutter før, da er det forshow.</p>
-      <div class="meta"><a href="https://magiccabaret.be/en/cabaret-odyssea/">magiccabaret.be</a></div>
+      <p class="desc">Kabaret med elleve artister på scenen, om tre barn som mister foreldrene og legger ut på en odyssé. Varer ca. 2 timer og 15 minutter med pause. Mat kan bestilles på forhånd: delingsfat for to med drikke (46 til 85 euro) til forshowet eller pausen, eller middag etter showet på brasseriet Correspondance i Gare Maritime (39 euro for to retter, 53 for tre, uten drikke, bordet fra 18:30). Kom gjerne 45 minutter før, da er det forshow.</p>
+      <div class="meta"><span class="price">Fra 30 euro, pluss gebyr</span><a href="https://magiccabaret.be/en/cabaret-odyssea/">magiccabaret.be</a></div>
     </li>
     <li class="item">
       <img src="img/balletlights.jpg" alt="Dansere i lysende kostymer" loading="lazy">
       <div class="time">17:00 til 19:00</div>
       <h4>Ballet of Lights: Tornerose</h4>
       <p class="where">NOVUM, Rue Père Eudore Devroye 2, Etterbeek</p>
-      <p class="desc">Ballett der danserne har kostymer med lys og forteller eventyret om Tornerose. 27 til 43 euro, pluss gebyr.</p>
-      <div class="meta"><a href="https://feverup.com/m/659015/en">feverup.com</a><span class="check">Sjekk sted og tid</span></div>
+      <p class="desc">Ballett der danserne har kostymer med lys og forteller eventyret om Tornerose.</p>
+      <div class="meta"><span class="price">27 til 43 euro, pluss gebyr</span><a href="https://feverup.com/m/659015/en">feverup.com</a><span class="check">Sjekk sted og tid</span></div>
     </li>
     <li class="item">
       <img src="img/archiduc.jpg" alt="L'Archiduc" loading="lazy">
@@ -173,36 +174,36 @@ footer p { margin: 0 0 8px; max-width: 62ch; }
   <h3>Kveld</h3>
   <ul class="list">
     <li class="item">
+      <img src="img/toone.jpg" alt="Dukketeateret Toone" loading="lazy">
+      <div class="time">16:00 og 20:30</div>
+      <h4>La Nativité et le Massacre des Innocents</h4>
+      <p class="where">Toone, rett ved Grand-Place</p>
+      <p class="desc">Julestykket med marionetter, spilles to ganger lørdag. Reserver på 02 511 71 37.</p>
+      <div class="meta"><span class="price">20 euro</span><a href="https://toone.be/en/">toone.be</a></div>
+    </li>
+    <li class="item">
       <img src="img/pinkwinter.png" alt="Plakat for Pink Winter Wonderland med fire dragartister" loading="lazy" style="object-position: center 25%">
       <div class="time">16:00 til 22:00</div>
       <h4>Pink Winter Wonderland</h4>
       <p class="where">Rue du Marché au Charbon, sentrum</p>
-      <p class="desc">Julefest i gata med dragshow med Tina Barthelina, Sovanja, Chloe Clarke og Kelly Cayne, og etterpå DJ Shade. Arrangert av Brussels Rainbow Village og The Arena BXL. Gratis. Plakaten sier 16:00, mens visit.brussels sier at det åpner 17:00.</p>
-      <div class="meta"><a href="https://www.visit.brussels/en/visitors/event-details.Pink-Winter-Wonderland.5700028748">visit.brussels</a></div>
+      <p class="desc">Julefest i gata med dragshow med Tina Barthelina, Sovanja, Chloe Clarke og Kelly Cayne, og etterpå DJ Shade. Arrangert av Brussels Rainbow Village og The Arena BXL. Plakaten sier 16:00, mens visit.brussels sier at det åpner 17:00.</p>
+      <div class="meta"><span class="price">Gratis</span><a href="https://www.visit.brussels/en/visitors/event-details.Pink-Winter-Wonderland.5700028748">visit.brussels</a></div>
     </li>
     <li class="item">
       <img src="img/subrosa.jpg" alt="Tre musikere med gitar, trommer og keyboard" loading="lazy">
       <div class="time">Dørene åpner 18:00</div>
       <h4>Sub Rosa Label Night</h4>
       <p class="where">Botanique, Museum, Rue Royale 236, Saint-Josse</p>
-      <p class="desc">Kveld for plateselskapet Sub Rosa, med fem konserter etter hverandre innen elektronisk og eksperimentell musikk og rock. Blutchings 18:45, Ogives 19:40, BOW 20:40, David Shea 21:40 og Scanner 22:40. 28,50 euro i forhåndssalg og 31,50 euro på dagen.</p>
-      <div class="meta"><a href="https://botanique.be/en/concert/sub-rosa-label-night-2026">botanique.be</a></div>
+      <p class="desc">Kveld for plateselskapet Sub Rosa, med fem konserter etter hverandre innen elektronisk og eksperimentell musikk og rock. Blutchings 18:45, Ogives 19:40, BOW 20:40, David Shea 21:40 og Scanner 22:40.</p>
+      <div class="meta"><span class="price">28,50 euro på forhånd, 31,50 på dagen</span><a href="https://botanique.be/en/concert/sub-rosa-label-night-2026">botanique.be</a></div>
     </li>
     <li class="item">
       <img src="img/comedy.jpg" alt="Top Shelf Comedy" loading="lazy">
       <div class="time">20:00 til 22:00</div>
       <h4>Top Shelf Comedy</h4>
       <p class="where">La Plume Persée, Ixelles</p>
-      <p class="desc">Standup på engelsk fra Side Splitters Comedy Club, med Dan Belkin fra Canada som hovednavn og Mari Volar fra Estland. Fra 10,63 euro, og nå med to billetter for prisen av én. Eventbrite skriver at salget snart stenger.</p>
-      <div class="meta"><a href="https://www.eventbrite.be/e/top-shelf-comedy-stand-up-comedy-showcase-in-english-tickets-2005210313025">eventbrite.be</a></div>
-    </li>
-    <li class="item">
-      <img src="img/toone.jpg" alt="Dukketeateret Toone" loading="lazy">
-      <div class="time">16:00 og 20:30</div>
-      <h4>La Nativité et le Massacre des Innocents</h4>
-      <p class="where">Toone, rett ved Grand-Place</p>
-      <p class="desc">Julestykket med marionetter spilles to ganger lørdag, se fredag. 20 euro. Reserver på 02 511 71 37.</p>
-      <div class="meta"><a href="https://toone.be/en/">toone.be</a></div>
+      <p class="desc">Standup på engelsk fra Side Splitters Comedy Club, med Dan Belkin fra Canada som hovednavn og Mari Volar fra Estland. Eventbrite skriver at salget snart stenger.</p>
+      <div class="meta"><span class="price">Fra 10,63 euro, to for én</span><a href="https://www.eventbrite.be/e/top-shelf-comedy-stand-up-comedy-showcase-in-english-tickets-2005210313025">eventbrite.be</a></div>
     </li>
     <li class="item">
       <img src="img/moustache2.webp" alt="Plakat for La Grande Boum" loading="lazy">
